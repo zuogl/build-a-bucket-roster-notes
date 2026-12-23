@@ -1,0 +1,5 @@
+site_name: "Build a Bucket Lineup & Mode Notes"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
